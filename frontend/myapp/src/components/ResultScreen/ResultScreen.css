@@ -1,0 +1,182 @@
+/* @import url('https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Space+Mono:wght@400;700&display=swap'); */
+
+.result-root {
+  min-height: 100vh;
+  background: #0a0a1a;
+  background-image: radial-gradient(ellipse 80% 50% at 50% -20%, rgba(124,58,237,0.15) 0%, transparent 70%);
+  font-family: 'Outfit', sans-serif;
+  color: #f1f0ff;
+  display: flex;
+  align-items: flex-start;
+  justify-content: center;
+  padding: 2rem 1rem;
+}
+
+.result-card {
+  background: #12122a;
+  border: 1px solid rgba(124,58,237,0.3);
+  border-radius: 24px;
+  width: 100%;
+  max-width: 640px;
+  overflow: hidden;
+  box-shadow: 0 30px 80px rgba(0,0,0,0.5);
+  animation: slideUp 0.35s ease;
+}
+@keyframes slideUp {
+  from { opacity: 0; transform: translateY(30px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+
+
+.result-banner {
+  padding: 2.5rem 2rem 2rem;
+  text-align: center;
+  border-bottom: 1px solid rgba(124,58,237,0.2);
+}
+.result-banner.pass {
+  background: linear-gradient(135deg, rgba(16,185,129,0.15), rgba(124,58,237,0.15));
+}
+.result-banner.fail {
+  background: linear-gradient(135deg, rgba(239,68,68,0.1), rgba(124,58,237,0.1));
+}
+.result-emoji { font-size: 3rem; display: block; margin-bottom: 0.5rem; animation: bounce 0.6s ease; }
+@keyframes bounce {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-10px); }
+}
+.result-banner h1 { font-size: 2rem; font-weight: 800; margin-bottom: 0.25rem; }
+.result-banner.pass h1 { color: #10b981; }
+.result-banner.fail h1 { color: #ef4444; }
+.result-banner p { color: #9ca3af; font-size: 0.95rem; }
+
+
+.score-ring-wrap {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.75rem;
+  padding: 2rem;
+  border-bottom: 1px solid rgba(124,58,237,0.15);
+}
+.score-ring {
+  width: 130px;
+  height: 130px;
+  border-radius: 50%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  border: 5px solid;
+  gap: 2px;
+}
+.score-ring.pass { border-color: #10b981; box-shadow: 0 0 30px rgba(16,185,129,0.3); }
+.score-ring.fail { border-color: #ef4444; box-shadow: 0 0 30px rgba(239,68,68,0.2); }
+.score-pct { font-family: 'Space Mono', monospace; font-size: 2rem; font-weight: 700; }
+.score-label { font-size: 0.78rem; color: #9ca3af; }
+
+.score-coins {
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+  background: rgba(245,158,11,0.1);
+  border: 1px solid rgba(245,158,11,0.3);
+  border-radius: 20px;
+  padding: 0.35rem 1rem;
+  font-size: 0.9rem;
+}
+.coins-earned { color: #f59e0b; font-weight: 600; }
+
+
+.result-breakdown {
+  padding: 1.5rem 2rem;
+}
+.result-breakdown h3 {
+  font-size: 1rem;
+  font-weight: 700;
+  margin-bottom: 1rem;
+  color: #a5b4fc;
+}
+.breakdown-list {
+  display: flex;
+  flex-direction: column;
+  gap: 0.6rem;
+  max-height: 280px;
+  overflow-y: auto;
+  padding-right: 4px;
+}
+.breakdown-list::-webkit-scrollbar { width: 3px; }
+.breakdown-list::-webkit-scrollbar-thumb { background: rgba(124,58,237,0.3); border-radius: 3px; }
+
+.breakdown-item {
+  border-radius: 10px;
+  padding: 0.65rem 0.9rem;
+  border: 1px solid;
+  font-size: 0.85rem;
+}
+.breakdown-item.correct {
+  background: rgba(16,185,129,0.06);
+  border-color: rgba(16,185,129,0.25);
+}
+.breakdown-item.wrong {
+  background: rgba(239,68,68,0.06);
+  border-color: rgba(239,68,68,0.2);
+}
+
+.breakdown-q {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.5rem;
+  margin-bottom: 0.25rem;
+}
+.breakdown-num {
+  min-width: 22px;
+  height: 22px;
+  background: rgba(124,58,237,0.2);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 0.72rem;
+  font-weight: 700;
+  flex-shrink: 0;
+}
+.breakdown-question {
+  flex: 1;
+  color: #e2e8f0;
+  line-height: 1.4;
+}
+.breakdown-icon { font-size: 0.9rem; flex-shrink: 0; }
+
+.breakdown-ans {
+  display: flex;
+  gap: 1rem;
+  padding-left: 1.75rem;
+  flex-wrap: wrap;
+}
+.your-ans { color: #f87171; font-size: 0.8rem; }
+.correct-ans { color: #34d399; font-size: 0.8rem; }
+
+
+.result-actions {
+  padding: 1.25rem 2rem 1.75rem;
+  display: flex;
+  justify-content: center;
+}
+.btn-home {
+  background: linear-gradient(135deg, #7c3aed, #a855f7);
+  border: none;
+  color: white;
+  padding: 0.75rem 2rem;
+  border-radius: 12px;
+  font-family: 'Outfit', sans-serif;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s;
+  box-shadow: 0 4px 15px rgba(124,58,237,0.35);
+  width:182px;
+}
+.btn-home:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 25px rgba(124,58,237,0.55);
+}

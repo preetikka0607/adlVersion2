@@ -1,0 +1,42 @@
+/* .home{
+  background: url("/frontend/myapp/src/assets/bgImage.svg") no-repeat center center fixed;
+  background-size: cover;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+} */
+
+.home {
+  min-height: 100vh;
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+}
+
+.header{
+  color:  #8d5acf;
+}
+
+.Feat-container{
+  display: flex;
+  gap: 30px; 
+  margin-bottom: 40px;
+  flex-wrap:wrap;
+  align-items: center;
+  justify-content: center;
+  max-width: 1000px;
+}
+
+button{
+    width: 80px;
+    height: 40px;
+    background: transparent;
+    border-style: none;
+    background-color: #8d5acf;
+    color: white;
+    border-radius: 10px;
+
+}

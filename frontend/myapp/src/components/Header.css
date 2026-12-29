@@ -1,0 +1,61 @@
+.header{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    width: 100%;
+    background-color: #191138;
+   
+}
+.headerBtns{
+    width: 500px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.login-btn{
+    width: 80px;
+    height: 40px;
+    background: transparent;
+    border-style: none;
+    background-color: #8d5acf;
+    color: white;
+    border-radius: 10px;
+}
+
+.register-btn{
+    width: 80px;
+    height: 40px;
+    background: transparent;
+    border-style: none;
+    background-color: #8d5acf;
+    color:white;
+    border-radius: 10px;
+}
+
+.header-btn{
+    width: 100px;
+    height: 40px;
+    background: transparent;
+    border-style: none;
+    background-color: #08002945;
+    color: white;
+    border-radius: 10px;
+    border: 1px solid #8d5acf;
+
+}
+
+.logo-container{
+    display: flex;
+    gap: 5px;
+    align-items: center;
+    justify-content: center;
+}
+
+.img-logo-container{
+    width: 50px;
+    height: 50px;
+}
+.img-logo{
+    width: 100%;
+    height: 100%;
+}

@@ -1,0 +1,295 @@
+/* ============================================================
+   Stats.css  —  AssessPoint dark-purple theme
+   ============================================================ */
+
+/* ---------- page shell ---------- */
+.stats-page {
+  min-height: 100vh;
+  background: #0d0a1e;
+  padding: 2rem 2.5rem 4rem;
+  font-family: "Inter", "Segoe UI", sans-serif;
+  color: #e2e0f0;
+}
+
+/* ---------- page header ---------- */
+.stats-page__header {
+  margin-bottom: 2rem;
+}
+
+.stats-page__title {
+  font-size: 1.75rem;
+  font-weight: 700;
+  color: #fff;
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  margin: 0 0 0.4rem;
+}
+
+.stats-page__title-icon {
+  color: #a855f7;
+}
+
+.stats-page__subtitle {
+  color: rgba(255, 255, 255, 0.45);
+  font-size: 0.9rem;
+  margin: 0;
+}
+
+/* ---------- summary cards ---------- */
+.stats-summary {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 1rem;
+  margin-bottom: 2rem;
+}
+
+@media (max-width: 900px) {
+  .stats-summary {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 520px) {
+  .stats-summary {
+    grid-template-columns: 1fr;
+  }
+  .stats-page {
+    padding: 1.25rem 1rem 3rem;
+  }
+}
+
+.stat-card {
+  background: #13102a;
+  border: 1px solid rgba(168, 85, 247, 0.18);
+  border-radius: 14px;
+  padding: 1.2rem 1.4rem;
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  transition: border-color 0.25s, transform 0.2s;
+}
+
+.stat-card:hover {
+  border-color: rgba(168, 85, 247, 0.45);
+  transform: translateY(-2px);
+}
+
+.stat-card__icon {
+  font-size: 1.6rem;
+  width: 2.8rem;
+  height: 2.8rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: rgba(255, 255, 255, 0.05);
+  border-radius: 10px;
+  flex-shrink: 0;
+}
+
+.stat-card__info {
+  display: flex;
+  flex-direction: column;
+}
+
+.stat-card__value {
+  font-size: 1.5rem;
+  font-weight: 700;
+  line-height: 1.2;
+}
+
+.stat-card__label {
+  font-size: 0.78rem;
+  color: rgba(255, 255, 255, 0.45);
+  margin-top: 0.15rem;
+}
+
+/* ---------- charts grid ---------- */
+.stats-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1.25rem;
+}
+
+@media (max-width: 900px) {
+  .stats-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+.chart-card--wide {
+  grid-column: span 2;
+}
+
+.chart-card--half {
+  grid-column: span 1;
+}
+
+.chart-card--full {
+  grid-column: span 2;
+}
+
+@media (max-width: 900px) {
+  .chart-card--wide,
+  .chart-card--half,
+  .chart-card--full {
+    grid-column: span 1;
+  }
+}
+
+/* ---------- individual chart card ---------- */
+.chart-card {
+  background: #13102a;
+  border: 1px solid rgba(168, 85, 247, 0.15);
+  border-radius: 16px;
+  padding: 1.5rem 1.6rem;
+  transition: border-color 0.25s;
+}
+
+.chart-card:hover {
+  border-color: rgba(168, 85, 247, 0.35);
+}
+
+.chart-card__desc {
+  font-size: 0.8rem;
+  color: rgba(255, 255, 255, 0.4);
+  margin: 0.2rem 0 1.2rem;
+}
+
+.chart-card__canvas {
+  position: relative;
+  height: 240px;
+}
+
+.chart-card__canvas--doughnut {
+  height: 220px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.chart-card__canvas--tall {
+  height: 300px;
+}
+
+/* ---------- section header ---------- */
+.section-header {
+  display: flex;
+  align-items: center;
+  gap: 0.55rem;
+  margin-bottom: 0.3rem;
+}
+
+.section-header__icon {
+  color: #a855f7;
+  font-size: 1rem;
+}
+
+.section-header__title {
+  font-size: 1rem;
+  font-weight: 600;
+  color: #fff;
+  margin: 0;
+}
+
+/* ---------- doughnut center label ---------- */
+.chart-card__canvas--doughnut canvas {
+  position: absolute;
+  inset: 0;
+  width: 100% !important;
+  height: 100% !important;
+}
+
+.doughnut-center {
+  position: absolute;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  pointer-events: none;
+}
+
+.doughnut-center__value {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: #fff;
+  line-height: 1;
+}
+
+.doughnut-center__label {
+  font-size: 0.7rem;
+  color: rgba(255, 255, 255, 0.45);
+  margin-top: 0.2rem;
+}
+
+/* ---------- pass / fail badges ---------- */
+.passfail-badges {
+  display: flex;
+  gap: 0.75rem;
+  margin-top: 1rem;
+  justify-content: center;
+}
+
+.passfail-badge {
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+  font-size: 0.82rem;
+  font-weight: 600;
+  padding: 0.35rem 0.85rem;
+  border-radius: 999px;
+}
+
+.passfail-badge--pass {
+  background: rgba(74, 222, 128, 0.12);
+  color: #4ade80;
+  border: 1px solid rgba(74, 222, 128, 0.3);
+}
+
+.passfail-badge--fail {
+  background: rgba(248, 113, 113, 0.12);
+  color: #f87171;
+  border: 1px solid rgba(248, 113, 113, 0.3);
+}
+
+/* ---------- empty state ---------- */
+.empty-state {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  height: 100%;
+  color: rgba(255, 255, 255, 0.2);
+  gap: 0.5rem;
+}
+
+.empty-state__icon {
+  font-size: 2rem;
+}
+
+.empty-state p {
+  font-size: 0.85rem;
+  margin: 0;
+}
+
+/* ---------- loading / error ---------- */
+.stats-loading,
+.stats-error {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 60vh;
+  gap: 1rem;
+  color: rgba(255, 255, 255, 0.5);
+  font-size: 0.95rem;
+}
+
+.stats-loading__icon {
+  font-size: 2.5rem;
+  color: #a855f7;
+}
+
+.stats-error svg {
+  font-size: 2.5rem;
+  color: #f87171;
+}
